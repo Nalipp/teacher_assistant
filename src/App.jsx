@@ -1,16 +1,20 @@
 import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
+import Sidebar from './Sidebar'
+import Header from './Header'
+import TeacherChatThread from './TeacherChatThread'
+import AssistantChatThread from './AssistantChatThread'
 import './App.css'
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
     <>
-      <div>
-        <h1>hi</h1>
+      <Sidebar />
+      <Header />
+      <div className="main-content">
+        {/* Main content area */}
       </div>
+      <TeacherChatThread />
+      <AssistantChatThread />
     </>
   )
 }

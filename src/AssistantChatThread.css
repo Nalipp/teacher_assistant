@@ -1,0 +1,52 @@
+.assistant-chat-thread {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  width: 40vw;
+  height: calc(100vh - 200px);
+  display: flex;
+  flex-direction: column;
+  z-index: 1000;
+  background-color: #f8fafc;
+  padding: 2rem;
+}
+
+.assistant-chat-thread .messages-area {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-bottom: 1rem;
+  /* Align messages to the right side of the container */
+  align-items: flex-end;
+}
+
+.assistant-chat-thread .input-area {
+  flex-shrink: 0;
+}
+
+/* Update ChatInput to fill the width */
+.assistant-chat-thread .input-area .chat-input-container {
+  position: static;
+  width: 100%;
+  margin: 0;
+}
+
+/* Scroll behavior */
+.assistant-chat-thread .messages-area::-webkit-scrollbar {
+  width: 4px;
+}
+
+.assistant-chat-thread .messages-area::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.assistant-chat-thread .messages-area::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 2px;
+}
+
+.assistant-chat-thread .messages-area::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}

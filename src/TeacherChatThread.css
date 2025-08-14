@@ -1,0 +1,54 @@
+.teacher-chat-thread {
+  position: fixed;
+  top: 100px;
+  left: calc(5vw + 2rem);
+  width: 40vw;
+  height: calc(100vh - 120px);
+  display: flex;
+  flex-direction: column;
+  z-index: 1000;
+  background-color: #f8fafc;
+  padding: 2rem;
+}
+
+.teacher-chat-thread .messages-area {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-top: 1rem;
+  /* Align messages to the right side of the container */
+  align-items: flex-end;
+  justify-content: flex-start;
+}
+
+.teacher-chat-thread .input-area {
+  flex-shrink: 0;
+  order: -1;
+}
+
+/* Update ChatInput to fill the width */
+.teacher-chat-thread .input-area .chat-input-container {
+  position: static;
+  width: 100%;
+  margin: 0;
+}
+
+/* Scroll behavior */
+.teacher-chat-thread .messages-area::-webkit-scrollbar {
+  width: 4px;
+}
+
+.teacher-chat-thread .messages-area::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.teacher-chat-thread .messages-area::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 2px;
+}
+
+.teacher-chat-thread .messages-area::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}

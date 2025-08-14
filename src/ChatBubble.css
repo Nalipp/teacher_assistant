@@ -1,0 +1,120 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+.chat-bubble {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  margin-bottom: 16px;
+}
+
+.chat-bubble.user {
+  flex-direction: row-reverse;
+}
+
+.chat-bubble.llm {
+  flex-direction: row;
+  align-self: flex-start;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  background-color: #eef2ff;
+  border-radius: 76.875px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 800;
+  font-size: 16px;
+  color: #6366f1;
+  letter-spacing: -0.112px;
+  flex-shrink: 0;
+}
+
+.chat-bubble.user .avatar {
+  background-color: #f1f5f9;
+  color: #64748b;
+}
+
+.chat-bubble.llm .avatar {
+  background-color: #eef2ff;
+  color: #6366f1;
+}
+
+.message-container {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 12px;
+  box-shadow: 0px 1px 2px 0px rgba(16, 24, 40, 0.05);
+  max-width: 300px;
+  min-width: 40%;
+}
+
+.chat-bubble.user .message-container {
+  background-color: #6366f1;
+  border-color: #6366f1;
+  color: #ffffff;
+}
+
+.chat-bubble.llm .message-container {
+  background-color: #ffffff;
+  border-color: #e2e8f0;
+  max-width: 500px;
+  min-width: 40%;
+}
+
+.message-text {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+  color: #1e293b;
+  letter-spacing: -0.084px;
+  margin-bottom: 8px;
+  text-align: left;
+  white-space: pre-line;
+}
+
+.chat-bubble.user .message-text {
+  color: #ffffff;
+}
+
+.message-footer {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  justify-content: flex-end;
+}
+
+.timestamp {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 16px;
+  color: #64748b;
+  letter-spacing: -0.06px;
+}
+
+.chat-bubble.user .timestamp {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.chat-bubble.llm .timestamp {
+  color: #64748b;
+}
+
+.check-icon {
+  width: 12px;
+  height: 12px;
+  color: #64748b;
+}
+
+.chat-bubble.user .check-icon {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.chat-bubble.llm .check-icon {
+  color: #64748b;
+}

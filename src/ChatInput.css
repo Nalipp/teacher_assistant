@@ -1,0 +1,171 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+.chat-input-container {
+  position: fixed;
+  bottom: 2rem;
+  left: calc(10vw + 2rem);
+  width: 40vw;
+}
+
+.chat-input-form {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  padding: 12px;
+  box-shadow: 0px 8px 12px -3px rgba(16, 24, 40, 0.08), 0px 3px 4px -1px rgba(16, 24, 40, 0.03);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  cursor: text;
+  transition: opacity 0.2s ease;
+}
+
+.chat-input-form.disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.input-section {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.attachment-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #64748b;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.attachment-button:hover {
+  color: #475569;
+}
+
+.attachment-button svg {
+  width: 18px;
+  height: 18px;
+}
+
+.message-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 16px;
+  color: #1e293b;
+  letter-spacing: -0.08px;
+  padding: 0;
+}
+
+.message-input::placeholder {
+  color: #64748b;
+}
+
+.message-input:disabled {
+  background-color: #f8fafc;
+  color: #94a3b8;
+  cursor: not-allowed;
+}
+
+.message-input:disabled::placeholder {
+  color: #cbd5e1;
+}
+
+.actions-section {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 6px;
+}
+
+.icon-button {
+  width: 20px;
+  height: 20px;
+  border: 1px solid #cbd5e1;
+  border-radius: 123px;
+  background-color: #ffffff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #64748b;
+  transition: all 0.2s ease;
+}
+
+.icon-button:hover {
+  background-color: #f8fafc;
+  border-color: #94a3b8;
+}
+
+.icon-button svg {
+  width: 12px;
+  height: 12px;
+}
+
+.send-button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 1234px;
+  background-color: #6366f1;
+  color: #ffffff;
+  cursor: pointer;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 700;
+  font-size: 10px;
+  line-height: 14px;
+  letter-spacing: -0.06px;
+  transition: all 0.2s ease;
+}
+
+.send-button:hover {
+  background-color: #5855eb;
+}
+
+.send-button:disabled {
+  background-color: #cbd5e1;
+  cursor: not-allowed;
+}
+
+.send-button i {
+  font-size: 14px;
+}
+
+.stop-button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 1234px;
+  background-color: #f8fafc;
+  color: #64748b;
+  cursor: pointer;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 700;
+  font-size: 10px;
+  line-height: 14px;
+  letter-spacing: -0.06px;
+  transition: all 0.2s ease;
+}
+
+.stop-button:hover {
+  background-color: #f1f5f9;
+}
+
+.stop-button i {
+  font-size: 14px;
+}

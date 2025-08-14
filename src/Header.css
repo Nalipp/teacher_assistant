@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap');
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 5vw;
+  right: 0;
+  height: 80px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  z-index: 999;
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 24px;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+.app-title {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 800;
+  font-size: 30px;
+  line-height: 38px;
+  color: #1e293b;
+  letter-spacing: -0.39px;
+  margin: 0;
+  white-space: nowrap;
+}
+

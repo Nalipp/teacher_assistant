@@ -1,8 +1,16 @@
 #root {
   max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
+  margin: 0;
+  padding: 0;
   text-align: center;
+}
+
+.main-content {
+  margin-left: 5vw;
+  margin-top: 80px;
+  padding: 2rem;
+  height: calc(100vh - 80px);
+  overflow: hidden;
 }
 
 .logo {
