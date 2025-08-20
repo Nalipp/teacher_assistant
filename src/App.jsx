@@ -7,15 +7,14 @@ import './App.css'
 
 function App() {
   return (
-    <>
+    <div className="app-container">
       <Sidebar />
       <Header />
-      <div className="main-content">
-        {/* Main content area */}
+      <div className="chat-container">
+        <TeacherChatThread />
+        <AssistantChatThread />
       </div>
-      <TeacherChatThread />
-      <AssistantChatThread />
-    </>
+    </div>
   )
 }
 

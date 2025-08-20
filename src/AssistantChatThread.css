@@ -1,14 +1,11 @@
 .assistant-chat-thread {
-  position: fixed;
-  bottom: 2rem;
-  right: 2rem;
-  width: 40vw;
-  height: calc(100vh - 200px);
+  flex: 1;
   display: flex;
   flex-direction: column;
-  z-index: 1000;
   background-color: #f8fafc;
   padding: 2rem;
+  border-radius: 8px;
+  height: 100%;
 }
 
 .assistant-chat-thread .messages-area {

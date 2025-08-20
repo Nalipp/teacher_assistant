@@ -1,16 +1,27 @@
 #root {
-  max-width: 1280px;
   margin: 0;
   padding: 0;
-  text-align: center;
+  height: 100vh;
 }
 
-.main-content {
-  margin-left: 5vw;
-  margin-top: 80px;
-  padding: 2rem;
-  height: calc(100vh - 80px);
+.app-container {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  grid-template-rows: auto 1fr;
+  height: 100vh;
+  width: 100vw;
+  gap: 0;
   overflow: hidden;
+}
+
+.chat-container {
+  grid-column: 2;
+  grid-row: 2;
+  display: flex;
+  gap: 1rem;
+  height: 100%;
+  overflow: hidden;
+  border-left: 1px solid #e2e8f0;
 }
 
 .logo {
