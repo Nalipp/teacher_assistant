@@ -14,13 +14,14 @@
   display: flex;
   flex-direction: column;
   gap: 8px;
-  padding-bottom: 1rem;
+  padding-top: 1rem;
   /* Align messages to the right side of the container */
   align-items: flex-end;
 }
 
 .teacher-chat-thread .input-area {
   flex-shrink: 0;
+  order: -1;
 }
 
 /* Update ChatInput to fill the width */
