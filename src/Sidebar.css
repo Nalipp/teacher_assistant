@@ -1,7 +1,7 @@
 .sidebar {
   grid-column: 1;
   grid-row: 1 / 3;
-  width: 5vw;
+  width: 80px;
   background-color: #ffffff;
   border-right: 1px solid #e2e8f0;
   margin: 0;
@@ -15,6 +15,13 @@
   padding: 24px 16px;
   height: 100%;
   box-sizing: border-box;
+  gap: 32px;
+}
+
+.logo-section {
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
 }
 
 .nav-section {
@@ -49,7 +56,7 @@
   color: #334155;
 }
 
-.nav-button svg {
+.nav-button img {
   width: 24px;
   height: 24px;
 }
